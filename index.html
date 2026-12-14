@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kanvas Malam - Galeri Seni Putri Jasmine</title>
+    <style>
+        
+        body {
+            background-color: #0d0d0d;
+            color: #eeeeee;
+            font-family: Georgia, serif;
+            padding: 20px;
+        }
+
+        .kotak {
+            max-width: 600px;
+            margin: auto;
+            background-color: #1a1a1a;
+            border: 2px solid #d4af37;
+        }
+
+        header, footer {
+            background-color: #111111;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav {
+            background-color: #222222;
+            display: flex;
+            justify-content: center;
+            border-top: 1px solid #d4af37;
+            border-bottom: 1px solid #d4af37;
+        }
+
+        nav a {
+            color: #eeeeee;
+            text-decoration: none;
+            padding: 12px 15px;
+            display: block;
+        }
+
+        nav a:hover {
+            background-color: #d4af37;
+            color: #000000;
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .submenu {
+            display: none;
+            position: absolute;
+            background-color: #1a1a1a;
+            border: 1px solid #d4af37;
+            width: 145px;
+        }
+
+        .dropdown:hover .submenu {
+            display: block;
+        }
+
+        section {
+            display: none;
+            padding: 25px;
+        }
+
+        #beranda {
+            display: block;
+            text-align: center;
+        }
+
+        section:target ~ #beranda {
+            display: none;
+        }
+
+        section:target {
+            display: block;
+        }
+
+        h2 {
+            color: #d4af37;
+            text-align: center;
+        }
+
+        .lukisan {
+            width: 47%;
+            border: 1px solid #555555;
+            margin: 4px;
+        }
+
+        .puisi {
+            background-color: #111111;
+            border-left: 3px solid #d4af37;
+            padding: 15px;
+            font-style: italic;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+
+        th, td {
+            border: 1px solid #444444;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #262626;
+            color: #d4af37;
+        }
+
+        input, select, textarea, button {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 12px 0;
+            background-color: #262626;
+            color: #ffffff;
+            border: 1px solid #444444;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #d4af37;
+            color: #000000;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="kotak">
+    <header>
+        <small style="color: #d4af37;">✦ RUANG LUKISAN & SASTRA ✦</small>
+        <h1>Kanvas Malam</h1>
+    </header>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+
+        <div class="dropdown">
+            <a href="#arsir">Galeri Lukis ▾</a>
+            <div class="submenu">
+                <a href="#arsir">Sketsa Arsir</a>
+                <a href="#warna">Lukisan Warna</a>
+            </div>
+        </div>
+
+        <!-- Menu 3 + Submenu 2 -->
+        <div class="dropdown">
+            <a href="#proses">Proses Karya ▾</a>
+            <div class="submenu">
+                <a href="#proses">Video Melukis</a>
+                <a href="#puisi">Puisi Karya</a>
+            </div>
+        </div>
+
+        <a href="#katalog">Katalog</a>
+
+        <a href="#pesan">Pesan</a>
+    </nav>
+
+    <section id="arsir" style="text-align: center;">
+        <h2>✦ Sketsa Teknik Arsir ✦</h2>
+        <p>Kumpulan sketsa wajah dan objek dengan arsiran pensil grafit:</p>
+        <img src="Gambar2.jpg" alt="Sketsa Arsir 1" class="lukisan">
+        <img src="Gambar3.jpg" alt="Sketsa Arsir 2" class="lukisan">
+    </section>
+
+    <section id="warna" style="text-align: center;">
+        <h2>✦ Lukisan Warna & Ilustrasi ✦</h2>
+        <p>Eksplorasi permainan cahaya dan bayangan di atas kanvas:</p>
+        <img src="warna1.jpg" alt="Lukisan Warna 1" class="lukisan">
+        <img src="warna2.jpg" alt="Lukisan Warna 2" class="lukisan">
+    </section>
+
+    <section id="proses">
+        <h2>✦ Proses Pembuatan Karya ✦</h2>
+        <p>Cuplikan proses menggambar dari sketsa awal hingga selesai:</p>
+        <video controls style="width: 100%;">
+        <source src="James.mp4" type="video/mp4">
+        Browser Anda tidak mendukung tag video.
+        </video>
+    </section>
+
+    <section id="puisi">
+        <h2>✦ Puisi di Balik Kanvas ✦</h2>
+        <div class="puisi">
+            <b>"Goresan Pensil di Tengah Sunyi"</b><br><br>
+            Di atas ruang gelap yang tenang,<br>
+            Garis putih perlahan bercerita,<br>
+            Menangkap bayang yang tak terucap,<br>
+            Abadi dalam bingkai karya malam.<br><br>
+            <small style="color: #d4af37;">— Putri Jasmine</small>
+        </div>
+    </section>
+
+    <section id="katalog">
+        <h2>✦ Daftar & Detail Karya ✦</h2>
+        <table>
+            <tr><th>Judul Karya</th><th>Teknik / Media</th><th>Tahun</th></tr>
+            <tr><td>Bayang di Gelap</td><td>Arsir Pensil 2B & 6B</td><td>2026</td></tr>
+            <tr><td>Potret Teduh</td><td>Arsir Halus di Kertas A4</td><td>2026</td></tr>
+            <tr><td>Cahaya Senja</td><td>Cat Air & Pensil Warna</td><td>2026</td></tr>
+        </table>
+        <h4 style="color: #d4af37;">Alat Utama yang Digunakan:</h4>
+        <ul>
+            <li>Pensil Grafit (HB, 2B, 4B, 6B)</li>
+            <li>Kertas Sketsa 160 gsm</li>
+            <li>Penghapus Uli & Blending Stump</li>
+        </ul>
+    </section>
+
+    <section id="pesan">
+        <h2>✦ Pesan Sketsa / Buku Tamu ✦</h2>
+        <form>
+            <label>Nama Pengunjung:</label>
+            <input type="text" placeholder="Tulis namamu..." required>
+            <label>Jenis Karya yang Diminati:</label>
+            <select>
+                <option>Sketsa Wajah (Arsir Pensil)</option>
+                <option>Ilustrasi Pemandangan</option>
+                <option>Kolaborasi Puisi & Gambar</option>
+            </select>
+            <label>Kesan atau Pesan Karya:</label>
+            <textarea rows="3" placeholder="Tulis pesan atau detail pesanan..."></textarea>
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <section id="beranda">
+        <h2>✦ Selamat Datang di Kanvas Malam ✦</h2>
+        <p>Halo! Saya <b>Putri Jasmine</b> dari kelas <b>XI RPL 1</b>. Galeri digital bernuansa gelap ini dibuat khusus untuk memamerkan karya seni visual saya—mulai dari <i>sketsa teknik arsir pensil, lukisan warna, hingga puisi</i>.</p>
+    </section>
+
+    <footer>&copy; 2026 Kanvas Malam - Putri Jasmine (XI RPL 1)</footer>
+</div>
+
+</body>
+</html>
